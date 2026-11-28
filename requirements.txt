@@ -1,5 +1,6 @@
 streamlit==1.41.1
 deepface==0.0.93
+tensorflow==2.16.2
 tf-keras==2.16.0
 numpy<2
 Pillow>=10.0.0
